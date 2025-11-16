@@ -12,5 +12,5 @@ import lombok.Setter;
 public class ProjetDetailDTO {
     private String description;
     private String technolgie;
-    private String dateDebut;
+    private String dateDebut; // format "dd/MM/yyyy"
 }

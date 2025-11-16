@@ -13,13 +13,11 @@ public class ProjetDetailController {
 
     private final ServiceDTO serviceDTO;
 
-    // ✅ Endpoint pour ajouter un projet
     @PostMapping("/add")
     public ProjetDetail createProjet(@RequestBody ProjetDetail projetDetail) {
         return serviceDTO.addProjet(projetDetail);
     }
 
-    // ✅ Endpoint pour afficher le DTO du projet
     @GetMapping("/{id}/details")
     public ProjetDetailDTO getDetailsProjet(@PathVariable Long id) {
         return serviceDTO.getDetailsProjet(id);
